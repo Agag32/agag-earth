@@ -1,280 +1,172 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AGAG Earth | Explore Our Planet</title>
+<title>AGAG Earth | Oceans & Seas</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-  font-family:Arial,sans-serif;
-  background:#050505;
-  color:#eee;
-  line-height:1.7;
-}
-header{
-  position:sticky;top:0;z-index:10;
-  background:#080808ee;
-  border-bottom:1px solid #b99850;
-  padding:18px 7%;
-  display:flex;justify-content:space-between;
-  align-items:center;flex-wrap:wrap;gap:15px;
-}
-.logo{color:#e4c47d;font-size:25px;font-weight:bold;letter-spacing:3px}
-nav{display:flex;flex-wrap:wrap;gap:18px}
+body{background:#050505;color:#eee;font-family:Arial,sans-serif;line-height:1.7}
+header{padding:18px 7%;background:#090909;border-bottom:1px solid #b99850;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{color:#e4c47d;font-size:23px;font-weight:bold;letter-spacing:3px}
+nav{display:flex;gap:18px;flex-wrap:wrap}
 nav a{color:#ddd;text-decoration:none;font-size:14px}
 nav a:hover{color:#e4c47d}
-.hero{
-  min-height:570px;
-  display:flex;align-items:center;
-  padding:80px 9%;
-  background:
-  linear-gradient(90deg,#000 5%,#000b 50%,#0005),
-  url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=2000&q=85")
-  center/cover;
-}
-.hero-content{max-width:650px}
-.eyebrow{color:#e4c47d;letter-spacing:4px;font-size:13px}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.1;margin:20px 0;color:#e4c47d}
-.hero p{font-size:18px;color:#ddd;max-width:580px}
-.btn{
-  display:inline-block;margin-top:28px;
-  padding:12px 25px;border:1px solid #e4c47d;
-  color:#e4c47d;text-decoration:none;
-}
-.btn:hover{background:#e4c47d;color:#000}
-section{padding:75px 8%;scroll-margin-top:85px}
-.section-title{text-align:center;margin-bottom:40px}
-.section-title h2{color:#e4c47d;font-size:34px}
-.section-title p{color:#aaa;margin-top:8px}
-.stats,.cards{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-  gap:20px;
-}
-.stat,.card{
-  background:#111;border:1px solid #302817;
-  padding:25px;border-radius:9px;
-}
-.stat h3{color:#e4c47d;font-size:28px}
-.stat p{color:#aaa;font-size:14px}
+.hero{padding:110px 8%;background:linear-gradient(90deg,#000e,#0007),url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1800&q=85") center/cover;min-height:440px;display:flex;align-items:center}
+.hero div{max-width:700px}
+.hero small{color:#e4c47d;letter-spacing:4px}
+h1{font-size:clamp(42px,7vw,72px);color:#e4c47d;line-height:1.15;margin:15px 0}
+.hero p{font-size:18px;color:#ddd}
+section{padding:70px 8%;scroll-margin-top:30px}
+.dark{background:#0b0b0b}
+.heading{text-align:center;margin-bottom:38px}
+.heading h2{color:#e4c47d;font-size:32px}
+.heading p{color:#aaa;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111;border:1px solid #382f20;border-radius:8px;padding:24px}
 .card h3{color:#e4c47d;margin-bottom:10px}
 .card p{color:#bbb}
-.card a{display:inline-block;margin-top:12px;color:#e4c47d}
-.dark-section{background:#0b0b0b}
-.feature{
-  max-width:900px;margin:auto;
-  background:#111;border-left:3px solid #e4c47d;
-  padding:28px;margin-bottom:22px;
-}
-.feature h3{color:#e4c47d;margin-bottom:8px}
-.feature p{color:#bbb}
-.data-note{text-align:center;color:#888;font-size:13px;margin-top:25px}
-footer{
-  background:#080808;border-top:1px solid #3a301e;
-  text-align:center;padding:35px;color:#999;
-}
+.fact{max-width:900px;margin:20px auto;background:#111;border-left:3px solid #e4c47d;padding:25px}
+.fact h3{color:#e4c47d;margin-bottom:8px}
+.note{text-align:center;color:#888;font-size:13px;margin-top:25px}
+footer{text-align:center;padding:35px;background:#080808;border-top:1px solid #49391e;color:#999}
 footer strong{color:#e4c47d}
-button{
-  background:#e4c47d;color:#080808;border:0;
-  padding:11px 18px;cursor:pointer;font-weight:bold;
-  border-radius:4px;margin:6px;
-}
-button:hover{background:#fff0c4}
-#fact-box{
-  max-width:650px;margin:20px auto 0;
-  padding:25px;background:#111;border:1px solid #b99850;
-  text-align:center;color:#ddd;min-height:90px;
-}
-@media(max-width:600px){
-  header{justify-content:center}
-  nav{justify-content:center}
-  section{padding:55px 6%}
-  .hero{min-height:500px;padding:60px 7%}
-}
+button{background:#e4c47d;border:0;padding:12px 20px;font-weight:bold;cursor:pointer;margin-top:15px}
+#oceanFact{text-align:center;padding:25px;background:#111;border:1px solid #b99850;max-width:650px;margin:20px auto;color:#ddd}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:75px 7%}section{padding:50px 6%}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">Α.Γ.Α.Γ EARTH</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#facts">Earth Facts</a>
-    <a href="#oceans">Oceans</a>
-    <a href="#atmosphere">Atmosphere</a>
-    <a href="#geology">Geology</a>
-    <a href="#climate">Climate</a>
-  </nav>
+<div class="logo">Α.Γ.Α.Γ EARTH</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="oceans.html">Oceans</a>
+<a href="#levels">Sea Levels</a>
+<a href="#currents">Currents</a>
+<a href="#depths">Ocean Depths</a>
+</nav>
 </header>
 
-<main>
-<div class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">Α.Γ.Α.Γ SCIENCE PROJECT</div>
-    <h1>Explore Our Planet</h1>
-    <p>Discover Earth's oceans, atmosphere, geology, climate and the incredible systems that make our planet unique.</p>
-    <a class="btn" href="#facts">DISCOVER EARTH</a>
-  </div>
+<div class="hero">
+<div>
+<small>AGAG EARTH SCIENCE</small>
+<h1>Oceans & Seas</h1>
+<p>Explore Earth's enormous oceans, underwater landscapes, sea levels, currents and the mysteries hidden beneath the surface.</p>
+</div>
 </div>
 
-<section id="facts">
-  <div class="section-title">
-    <h2>Earth at a Glance</h2>
-    <p>Essential scientific measurements of our planet.</p>
-  </div>
-  <div class="stats">
-    <div class="stat"><h3>4.54 Billion</h3><p>Approximate age of Earth in years</p></div>
-    <div class="stat"><h3>12,742 km</h3><p>Mean diameter of Earth</p></div>
-    <div class="stat"><h3>5.97 × 10²⁴ kg</h3><p>Approximate mass of Earth</p></div>
-    <div class="stat"><h3>9.81 m/s²</h3><p>Average surface gravitational acceleration</p></div>
-    <div class="stat"><h3>71%</h3><p>Approximate surface area covered by water</p></div>
-    <div class="stat"><h3>365.25 Days</h3><p>Approximate time for one orbit around the Sun</p></div>
-  </div>
-  <p class="data-note">Values are rounded scientific reference figures.</p>
+<section>
+<div class="heading">
+<h2>The World's Oceans</h2>
+<p>Five oceans connect the continents and influence our planet.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Pacific Ocean</h3><p>The largest and deepest ocean on Earth. It stretches between Asia, Australia and the Americas.</p></div>
+<div class="card"><h3>Atlantic Ocean</h3><p>The second-largest ocean, separating the Americas from Europe and Africa.</p></div>
+<div class="card"><h3>Indian Ocean</h3><p>The third-largest ocean, bordered by Africa, Asia, Australia and the Southern Ocean.</p></div>
+<div class="card"><h3>Southern Ocean</h3><p>Surrounds Antarctica and plays an important role in global ocean circulation.</p></div>
+<div class="card"><h3>Arctic Ocean</h3><p>The smallest and shallowest of the five oceans, surrounding the Arctic region.</p></div>
+</div>
 </section>
 
-<section class="dark-section" id="oceans">
-  <div class="section-title">
-    <h2>Oceans & Sea Level</h2>
-    <p>Explore the water systems covering most of our planet.</p>
-  </div>
-  <div class="cards">
-    <div class="card">
-      <h3>Global Sea Level</h3>
-      <p>Global mean sea level is the average height of the ocean surface. Scientists monitor changes using satellites and coastal tide gauges.</p>
-    </div>
-    <div class="card">
-      <h3>Ocean Depth</h3>
-      <p>The average ocean depth is approximately 3,688 metres. The deepest known ocean region is in the Mariana Trench.</p>
-    </div>
-    <div class="card">
-      <h3>Ocean Temperature</h3>
-      <p>Ocean temperatures vary greatly depending on latitude, depth, seasons and ocean currents.</p>
-    </div>
-    <div class="card">
-      <h3>Ocean Currents</h3>
-      <p>Large systems of moving seawater transport heat, nutrients and energy around the world.</p>
-    </div>
-    <div class="card">
-      <h3>Tides</h3>
-      <p>Tides are the regular rise and fall of sea levels, mainly caused by the gravitational influence of the Moon and Sun.</p>
-    </div>
-    <div class="card">
-      <h3>Sea Level Rise</h3>
-      <p>Global mean sea level changes over time because of warming ocean water and melting land ice.</p>
-    </div>
-  </div>
-  <p class="data-note">Sea level differs between locations. These descriptions are not live measurements.</p>
+<section class="dark" id="levels">
+<div class="heading">
+<h2>Sea Levels</h2>
+<p>How scientists measure the height of the world's oceans.</p>
+</div>
+<div class="fact">
+<h3>What is Global Mean Sea Level?</h3>
+<p>Global mean sea level is the average height of the ocean surface across the planet. Scientists use satellite altimeters and coastal tide gauges to monitor changes.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Sea Level Rise</h3><p>Global sea level rises mainly because seawater expands as it warms and because glaciers and ice sheets lose land ice.</p></div>
+<div class="card"><h3>Tide Gauges</h3><p>Instruments installed along coastlines measure changes in local sea level over time.</p></div>
+<div class="card"><h3>Satellite Altimetry</h3><p>Satellites measure the distance between the spacecraft and the ocean surface, helping scientists monitor global sea level.</p></div>
+<div class="card"><h3>Local Sea Levels</h3><p>Sea level is not identical everywhere. Ocean currents, winds, tides and land movement affect local measurements.</p></div>
+</div>
+<p class="note">Educational information. No live sea-level readings are displayed on this page.</p>
 </section>
 
-<section id="atmosphere">
-  <div class="section-title">
-    <h2>Earth's Atmosphere</h2>
-    <p>The layers of gases surrounding our planet.</p>
-  </div>
-  <div class="feature">
-    <h3>Troposphere</h3>
-    <p>The lowest atmospheric layer. Most clouds and weather events happen here.</p>
-  </div>
-  <div class="feature">
-    <h3>Stratosphere</h3>
-    <p>Contains the ozone layer, which absorbs much of the Sun's harmful ultraviolet radiation.</p>
-  </div>
-  <div class="feature">
-    <h3>Mesosphere</h3>
-    <p>A very cold atmospheric layer where many meteors burn up.</p>
-  </div>
-  <div class="feature">
-    <h3>Thermosphere</h3>
-    <p>A high atmospheric layer where auroras occur and some spacecraft orbit.</p>
-  </div>
-  <div class="feature">
-    <h3>Exosphere</h3>
-    <p>The outermost atmospheric layer, gradually transitioning into space.</p>
-  </div>
+<section id="depths">
+<div class="heading">
+<h2>Ocean Depths</h2>
+<p>Discover the different underwater zones.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Sunlight Zone</h3><p>Approximately 0–200 metres. Sunlight reaches this zone and supports much of ocean photosynthesis.</p></div>
+<div class="card"><h3>Twilight Zone</h3><p>Approximately 200–1,000 metres. Very little sunlight reaches this region.</p></div>
+<div class="card"><h3>Midnight Zone</h3><p>Approximately 1,000–4,000 metres. It is permanently dark and extremely cold.</p></div>
+<div class="card"><h3>Abyssal Zone</h3><p>Approximately 4,000–6,000 metres. This region contains vast deep-sea plains.</p></div>
+<div class="card"><h3>Hadal Zone</h3><p>Below approximately 6,000 metres. It includes the deepest ocean trenches.</p></div>
+</div>
 </section>
 
-<section class="dark-section" id="geology">
-  <div class="section-title">
-    <h2>Geology & Earth's Interior</h2>
-    <p>Discover the structure and forces shaping our planet.</p>
-  </div>
-  <div class="cards">
-    <div class="card"><h3>Earth's Crust</h3><p>The thin, solid outer layer where continents and ocean floors exist.</p></div>
-    <div class="card"><h3>Mantle</h3><p>A thick layer of hot rock beneath the crust. Its slow movement helps drive plate tectonics.</p></div>
-    <div class="card"><h3>Outer Core</h3><p>A liquid metallic layer, mainly iron and nickel, that helps generate Earth's magnetic field.</p></div>
-    <div class="card"><h3>Inner Core</h3><p>A solid, extremely hot central region made mainly of iron and nickel.</p></div>
-    <div class="card"><h3>Earthquakes</h3><p>Ground shaking caused by the sudden release of energy within Earth's crust.</p></div>
-    <div class="card"><h3>Volcanoes</h3><p>Openings through which molten rock, gases and other materials can reach the surface.</p></div>
-  </div>
-</section>
-
-<section id="climate">
-  <div class="section-title">
-    <h2>Climate & Environment</h2>
-    <p>Understand the systems that influence Earth's environment.</p>
-  </div>
-  <div class="cards">
-    <div class="card"><h3>Climate Change</h3><p>Long-term changes in temperatures and weather patterns, with human activities now being the main driver of recent global warming.</p></div>
-    <div class="card"><h3>Global Warming</h3><p>The long-term increase in Earth's average surface temperature, largely caused by greenhouse gas emissions.</p></div>
-    <div class="card"><h3>Biodiversity</h3><p>The variety of life on Earth, from microscopic organisms to plants, animals and entire ecosystems.</p></div>
-    <div class="card"><h3>Deforestation</h3><p>The removal of forests, which can affect habitats, biodiversity, carbon storage and water cycles.</p></div>
-    <div class="card"><h3>Natural Resources</h3><p>Materials and energy sources from nature that support life and human societies.</p></div>
-    <div class="card"><h3>Renewable Energy</h3><p>Energy from naturally replenished sources such as sunlight, wind and moving water.</p></div>
-  </div>
-</section>
-
-<section class="dark-section">
-  <div class="section-title">
-    <h2>Did You Know?</h2>
-    <p>Discover a random fact about planet Earth.</p>
-  </div>
-  <div id="fact-box">Click the button to discover an Earth fact.</div>
-  <div style="text-align:center">
-    <button onclick="newFact()">Discover a Fact</button>
-  </div>
+<section class="dark" id="currents">
+<div class="heading">
+<h2>Ocean Currents</h2>
+<p>Massive movements of seawater that influence Earth's climate.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Gulf Stream</h3><p>A powerful warm Atlantic current that transports heat toward the North Atlantic.</p></div>
+<div class="card"><h3>Antarctic Circumpolar Current</h3><p>A major current that flows around Antarctica and connects the world's major ocean basins.</p></div>
+<div class="card"><h3>Kuroshio Current</h3><p>A warm current in the western North Pacific, flowing northward near Japan.</p></div>
+<div class="card"><h3>Thermohaline Circulation</h3><p>A global circulation system influenced by differences in water temperature and salinity.</p></div>
+</div>
 </section>
 
 <section>
-  <div class="section-title">
-    <h2>About Α.Γ.Α.Γ Earth</h2>
-    <p>Science, discovery and understanding our planet.</p>
-  </div>
-  <div class="feature">
-    <h3>Our Purpose</h3>
-    <p>Α.Γ.Α.Γ Earth is dedicated to exploring the science of our planet. From the deepest oceans to the highest layers of the atmosphere, our goal is to make Earth science accessible and interesting.</p>
-  </div>
-  <div class="feature">
-    <h3>Our Vision</h3>
-    <p>We aim to build an educational platform that brings together information about Earth's systems, scientific discoveries and environmental changes.</p>
-  </div>
+<div class="heading">
+<h2>Ocean Discoveries</h2>
+<p>There is still much to learn about Earth's underwater world.</p>
+</div>
+<div class="fact">
+<h3>Underwater Ecosystems</h3>
+<p>Coral reefs, deep-sea hydrothermal vents, kelp forests and open-ocean habitats support extraordinary forms of life.</p>
+</div>
+<div class="fact">
+<h3>The Deepest Known Ocean Region</h3>
+<p>Challenger Deep, in the Mariana Trench of the Pacific Ocean, is the deepest known part of the world's oceans.</p>
+</div>
+<div class="fact">
+<h3>Why Oceans Matter</h3>
+<p>Oceans regulate climate, store heat, support biodiversity, transport nutrients and contribute to the global water cycle.</p>
+</div>
 </section>
-</main>
 
+<section class="dark">
+<div class="heading">
+<h2>Ocean Fact Generator</h2>
+<p>Discover a random fact about our oceans.</p>
+</div>
+<div id="oceanFact">Click below to discover an ocean fact.</div>
+<div style="text-align:center">
+<button onclick="showFact()">DISCOVER A FACT</button>
+</div>
+</section>
+
+</body>
 <footer>
-  <strong>Α.Γ.Α.Γ EARTH</strong>
-  <p>Explore Our Planet. Understand Our World.</p>
-  <p>Educational science project | 2026</p>
-  <p>Reference facts are approximate and should be checked against scientific sources.</p>
+<strong>Α.Γ.Α.Γ EARTH</strong>
+<p>Explore Our Planet. Understand Our Oceans.</p>
+<p>Educational science project | 2026</p>
 </footer>
 
 <script>
-const facts = [
-  "Earth is the only planet currently known to support life.",
-  "Earth's oceans cover approximately 71% of its surface.",
-  "Earth's magnetic field helps protect the planet from charged particles from the Sun.",
-  "The Pacific Ocean is the largest ocean on Earth.",
-  "Earth's atmosphere is made mostly of nitrogen and oxygen.",
-  "The Moon's gravity is the main cause of Earth's ocean tides.",
-  "Earth is not a perfect sphere. It is slightly flattened at the poles."
+const oceanFacts=[
+"The Pacific Ocean is the largest ocean on Earth.",
+"Ocean water covers approximately 71% of Earth's surface.",
+"Most of the world's volcanic activity occurs underwater.",
+"The ocean absorbs a large amount of excess heat from the climate system.",
+"Some deep-sea animals produce their own light through bioluminescence.",
+"Ocean tides are mainly influenced by the Moon and the Sun."
 ];
-
-function newFact(){
-  const random = Math.floor(Math.random() * facts.length);
-  document.getElementById("fact-box").textContent = facts[random];
+function showFact(){
+const i=Math.floor(Math.random()*oceanFacts.length);
+document.getElementById("oceanFact").textContent=oceanFacts[i];
 }
 </script>
-
-</body>
 </html>
